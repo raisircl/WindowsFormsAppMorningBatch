@@ -16,5 +16,16 @@ namespace WindowsFormsAppMorningBatch
         {
             InitializeComponent();
         }
+
+        private void FrmCalc_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnDigit_Click(object sender, EventArgs e)
+        {
+            Button btn=(Button)sender;  
+            textBox1.Text += btn.Text;  
+        }
     }
 }

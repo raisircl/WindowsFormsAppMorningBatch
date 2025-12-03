@@ -58,16 +58,46 @@
     <Compile Include="FrmCalc.Designer.cs">
       <DependentUpon>FrmCalc.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmControls.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmControls.Designer.cs">
+      <DependentUpon>FrmControls.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmDataBinding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDataBinding.Designer.cs">
+      <DependentUpon>FrmDataBinding.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmSum.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="FrmSum.Designer.cs">
       <DependentUpon>FrmSum.cs</DependentUpon>
     </Compile>
+    <Compile Include="Models\City.cs" />
+    <Compile Include="Models\District.cs" />
+    <Compile Include="Models\State.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Repos\CityRepo.cs" />
+    <Compile Include="Repos\DistrictRepo.cs" />
+    <Compile Include="Repos\Interfaces\ICityRepo.cs" />
+    <Compile Include="Repos\Interfaces\IDistrictRepo.cs" />
+    <Compile Include="Repos\Interfaces\IStateRepo.cs" />
+    <Compile Include="Repos\StateRepo.cs" />
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmCalc.resx">
+      <DependentUpon>FrmCalc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmControls.resx">
+      <DependentUpon>FrmControls.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDataBinding.resx">
+      <DependentUpon>FrmDataBinding.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmSum.resx">
       <DependentUpon>FrmSum.cs</DependentUpon>
