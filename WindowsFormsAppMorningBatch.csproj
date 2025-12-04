@@ -70,6 +70,12 @@
     <Compile Include="FrmDataBinding.Designer.cs">
       <DependentUpon>FrmDataBinding.cs</DependentUpon>
     </Compile>
+    <Compile Include="FrmDBDataBinding.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmDBDataBinding.Designer.cs">
+      <DependentUpon>FrmDBDataBinding.cs</DependentUpon>
+    </Compile>
     <Compile Include="FrmSum.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -98,6 +104,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FrmDataBinding.resx">
       <DependentUpon>FrmDataBinding.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmDBDataBinding.resx">
+      <DependentUpon>FrmDBDataBinding.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FrmSum.resx">
       <DependentUpon>FrmSum.cs</DependentUpon>
